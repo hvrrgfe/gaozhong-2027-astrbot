@@ -1,0 +1,12 @@
+platform:
+  - type: qq_official
+    enable: true
+    appid: "1905389281"
+    secret: "@QQAPPSECRET"
+
+platform_group:
+  qq_official:
+    platform:
+      - type: qq_official
+        appid: "1905389281"
+        secret: "@QQAPPSECRET"
