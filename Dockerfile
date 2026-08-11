@@ -31,4 +31,4 @@ RUN python -m pip install uv \
 
 EXPOSE 6185
 
-CMD ["python", "main.py"]
+CMD ["python", "main.py", "--reset-password"]
